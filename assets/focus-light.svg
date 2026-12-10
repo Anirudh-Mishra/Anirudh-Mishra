@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 270" width="670" height="270" role="img" aria-label="Six areas I keep coming back to: AI agents, LLM systems, retrieval, ML systems, efficiency and multimodal models">
+<style>
+.cap { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.14em; fill: #656d76; }
+.lab { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #656d76; }
+line { stroke: #d0d7de; stroke-width: 1.5px; stroke-linecap: round; }
+.dot { fill: #656d76; transform-box: fill-box; transform-origin: center; }
+.ring { fill: #AB3626; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.l0 { animation: l0 13.0s linear infinite; }
+@keyframes l0 { 0% { stroke: #d0d7de; stroke-width: 1.5px; } 3.85% { stroke: #d0d7de; stroke-width: 1.5px; } 6.54% { stroke: #AB3626; stroke-width: 2.5px; } 16.54% { stroke: #AB3626; stroke-width: 2.5px; } 19.23% { stroke: #d0d7de; stroke-width: 1.5px; } 34.62% { stroke: #d0d7de; stroke-width: 1.5px; } 37.31% { stroke: #AB3626; stroke-width: 2.5px; } 47.31% { stroke: #AB3626; stroke-width: 2.5px; } 50.00% { stroke: #d0d7de; stroke-width: 1.5px; } 100% { stroke: #d0d7de; stroke-width: 1.5px; } }
+.l1 { animation: l1 13.0s linear infinite; }
+@keyframes l1 { 0% { stroke: #d0d7de; stroke-width: 1.5px; } 19.23% { stroke: #d0d7de; stroke-width: 1.5px; } 21.92% { stroke: #AB3626; stroke-width: 2.5px; } 31.92% { stroke: #AB3626; stroke-width: 2.5px; } 34.62% { stroke: #d0d7de; stroke-width: 1.5px; } 34.62% { stroke: #d0d7de; stroke-width: 1.5px; } 37.31% { stroke: #AB3626; stroke-width: 2.5px; } 47.31% { stroke: #AB3626; stroke-width: 2.5px; } 50.00% { stroke: #d0d7de; stroke-width: 1.5px; } 100% { stroke: #d0d7de; stroke-width: 1.5px; } }
+.l2 { animation: l2 13.0s linear infinite; }
+@keyframes l2 { 0% { stroke: #d0d7de; stroke-width: 1.5px; } 3.85% { stroke: #d0d7de; stroke-width: 1.5px; } 6.54% { stroke: #AB3626; stroke-width: 2.5px; } 16.54% { stroke: #AB3626; stroke-width: 2.5px; } 19.23% { stroke: #d0d7de; stroke-width: 1.5px; } 19.23% { stroke: #d0d7de; stroke-width: 1.5px; } 21.92% { stroke: #AB3626; stroke-width: 2.5px; } 31.92% { stroke: #AB3626; stroke-width: 2.5px; } 34.62% { stroke: #d0d7de; stroke-width: 1.5px; } 100% { stroke: #d0d7de; stroke-width: 1.5px; } }
+.l3 { animation: l3 13.0s linear infinite; }
+@keyframes l3 { 0% { stroke: #d0d7de; stroke-width: 1.5px; } 3.85% { stroke: #d0d7de; stroke-width: 1.5px; } 6.54% { stroke: #AB3626; stroke-width: 2.5px; } 16.54% { stroke: #AB3626; stroke-width: 2.5px; } 19.23% { stroke: #d0d7de; stroke-width: 1.5px; } 80.77% { stroke: #d0d7de; stroke-width: 1.5px; } 83.46% { stroke: #AB3626; stroke-width: 2.5px; } 93.46% { stroke: #AB3626; stroke-width: 2.5px; } 96.15% { stroke: #d0d7de; stroke-width: 1.5px; } 100% { stroke: #d0d7de; stroke-width: 1.5px; } }
+.l4 { animation: l4 13.0s linear infinite; }
+@keyframes l4 { 0% { stroke: #d0d7de; stroke-width: 1.5px; } 50.00% { stroke: #d0d7de; stroke-width: 1.5px; } 52.69% { stroke: #AB3626; stroke-width: 2.5px; } 62.69% { stroke: #AB3626; stroke-width: 2.5px; } 65.38% { stroke: #d0d7de; stroke-width: 1.5px; } 65.38% { stroke: #d0d7de; stroke-width: 1.5px; } 68.08% { stroke: #AB3626; stroke-width: 2.5px; } 78.08% { stroke: #AB3626; stroke-width: 2.5px; } 80.77% { stroke: #d0d7de; stroke-width: 1.5px; } 100% { stroke: #d0d7de; stroke-width: 1.5px; } }
+.d-agents { animation: d-agents 13.0s linear infinite; } .t-agents { animation: t-agents 13.0s linear infinite; } .r-agents { animation: r-agents 13.0s linear infinite; }
+@keyframes d-agents { 0% { fill: #656d76; transform: scale(1); } 3.85% { fill: #656d76; transform: scale(1); } 6.54% { fill: #AB3626; transform: scale(1.7); } 16.54% { fill: #AB3626; transform: scale(1.7); } 19.23% { fill: #656d76; transform: scale(1); } 100% { fill: #656d76; transform: scale(1); } }
+@keyframes t-agents { 0% { fill: #656d76; } 3.85% { fill: #656d76; } 6.54% { fill: #1f2328; } 16.54% { fill: #1f2328; } 19.23% { fill: #656d76; } 100% { fill: #656d76; } }
+@keyframes r-agents { 0% { opacity: 0; transform: scale(1); } 3.85% { opacity: 0; transform: scale(1); } 6.54% { opacity: 0.22; transform: scale(3.4); } 16.54% { opacity: 0.22; transform: scale(3.4); } 19.23% { opacity: 0; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+.d-llm { animation: d-llm 13.0s linear infinite; } .t-llm { animation: t-llm 13.0s linear infinite; } .r-llm { animation: r-llm 13.0s linear infinite; }
+@keyframes d-llm { 0% { fill: #656d76; transform: scale(1); } 19.23% { fill: #656d76; transform: scale(1); } 21.92% { fill: #AB3626; transform: scale(1.7); } 31.92% { fill: #AB3626; transform: scale(1.7); } 34.62% { fill: #656d76; transform: scale(1); } 100% { fill: #656d76; transform: scale(1); } }
+@keyframes t-llm { 0% { fill: #656d76; } 19.23% { fill: #656d76; } 21.92% { fill: #1f2328; } 31.92% { fill: #1f2328; } 34.62% { fill: #656d76; } 100% { fill: #656d76; } }
+@keyframes r-llm { 0% { opacity: 0; transform: scale(1); } 19.23% { opacity: 0; transform: scale(1); } 21.92% { opacity: 0.22; transform: scale(3.4); } 31.92% { opacity: 0.22; transform: scale(3.4); } 34.62% { opacity: 0; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+.d-rag { animation: d-rag 13.0s linear infinite; } .t-rag { animation: t-rag 13.0s linear infinite; } .r-rag { animation: r-rag 13.0s linear infinite; }
+@keyframes d-rag { 0% { fill: #656d76; transform: scale(1); } 34.62% { fill: #656d76; transform: scale(1); } 37.31% { fill: #AB3626; transform: scale(1.7); } 47.31% { fill: #AB3626; transform: scale(1.7); } 50.00% { fill: #656d76; transform: scale(1); } 100% { fill: #656d76; transform: scale(1); } }
+@keyframes t-rag { 0% { fill: #656d76; } 34.62% { fill: #656d76; } 37.31% { fill: #1f2328; } 47.31% { fill: #1f2328; } 50.00% { fill: #656d76; } 100% { fill: #656d76; } }
+@keyframes r-rag { 0% { opacity: 0; transform: scale(1); } 34.62% { opacity: 0; transform: scale(1); } 37.31% { opacity: 0.22; transform: scale(3.4); } 47.31% { opacity: 0.22; transform: scale(3.4); } 50.00% { opacity: 0; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+.d-systems { animation: d-systems 13.0s linear infinite; } .t-systems { animation: t-systems 13.0s linear infinite; } .r-systems { animation: r-systems 13.0s linear infinite; }
+@keyframes d-systems { 0% { fill: #656d76; transform: scale(1); } 50.00% { fill: #656d76; transform: scale(1); } 52.69% { fill: #AB3626; transform: scale(1.7); } 62.69% { fill: #AB3626; transform: scale(1.7); } 65.38% { fill: #656d76; transform: scale(1); } 100% { fill: #656d76; transform: scale(1); } }
+@keyframes t-systems { 0% { fill: #656d76; } 50.00% { fill: #656d76; } 52.69% { fill: #1f2328; } 62.69% { fill: #1f2328; } 65.38% { fill: #656d76; } 100% { fill: #656d76; } }
+@keyframes r-systems { 0% { opacity: 0; transform: scale(1); } 50.00% { opacity: 0; transform: scale(1); } 52.69% { opacity: 0.22; transform: scale(3.4); } 62.69% { opacity: 0.22; transform: scale(3.4); } 65.38% { opacity: 0; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+.d-efficiency { animation: d-efficiency 13.0s linear infinite; } .t-efficiency { animation: t-efficiency 13.0s linear infinite; } .r-efficiency { animation: r-efficiency 13.0s linear infinite; }
+@keyframes d-efficiency { 0% { fill: #656d76; transform: scale(1); } 65.38% { fill: #656d76; transform: scale(1); } 68.08% { fill: #AB3626; transform: scale(1.7); } 78.08% { fill: #AB3626; transform: scale(1.7); } 80.77% { fill: #656d76; transform: scale(1); } 100% { fill: #656d76; transform: scale(1); } }
+@keyframes t-efficiency { 0% { fill: #656d76; } 65.38% { fill: #656d76; } 68.08% { fill: #1f2328; } 78.08% { fill: #1f2328; } 80.77% { fill: #656d76; } 100% { fill: #656d76; } }
+@keyframes r-efficiency { 0% { opacity: 0; transform: scale(1); } 65.38% { opacity: 0; transform: scale(1); } 68.08% { opacity: 0.22; transform: scale(3.4); } 78.08% { opacity: 0.22; transform: scale(3.4); } 80.77% { opacity: 0; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+.d-multimodal { animation: d-multimodal 13.0s linear infinite; } .t-multimodal { animation: t-multimodal 13.0s linear infinite; } .r-multimodal { animation: r-multimodal 13.0s linear infinite; }
+@keyframes d-multimodal { 0% { fill: #656d76; transform: scale(1); } 80.77% { fill: #656d76; transform: scale(1); } 83.46% { fill: #AB3626; transform: scale(1.7); } 93.46% { fill: #AB3626; transform: scale(1.7); } 96.15% { fill: #656d76; transform: scale(1); } 100% { fill: #656d76; transform: scale(1); } }
+@keyframes t-multimodal { 0% { fill: #656d76; } 80.77% { fill: #656d76; } 83.46% { fill: #1f2328; } 93.46% { fill: #1f2328; } 96.15% { fill: #656d76; } 100% { fill: #656d76; } }
+@keyframes r-multimodal { 0% { opacity: 0; transform: scale(1); } 80.77% { opacity: 0; transform: scale(1); } 83.46% { opacity: 0.22; transform: scale(3.4); } 93.46% { opacity: 0.22; transform: scale(3.4); } 96.15% { opacity: 0; transform: scale(1); } 100% { opacity: 0; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .dot { fill: #AB3626; } .lab { fill: #1f2328; }
+}
+</style>
+<text class="cap" x="335" y="18" text-anchor="middle">SIX AREAS I KEEP COMING BACK TO</text>
+<line class="l0" x1="182" y1="78" x2="539" y2="120.5"/>
+<line class="l1" x1="539" y1="120.5" x2="396.2" y2="64.4"/>
+<line class="l2" x1="182" y1="78" x2="396.2" y2="64.4"/>
+<line class="l3" x1="182" y1="78" x2="120.8" y2="149.4"/>
+<line class="l4" x1="253.4" y1="200.4" x2="488" y2="193.6"/>
+<circle class="ring r-agents" cx="182" cy="78" r="6"/>
+<circle class="dot d-agents" cx="182" cy="78" r="6"/>
+<text class="lab t-agents" x="182" y="61" text-anchor="middle">AI agents</text>
+<circle class="ring r-llm" cx="396.2" cy="64.4" r="6"/>
+<circle class="dot d-llm" cx="396.2" cy="64.4" r="6"/>
+<text class="lab t-llm" x="396.2" y="47.4" text-anchor="middle">LLM systems</text>
+<circle class="ring r-rag" cx="539" cy="120.5" r="6"/>
+<circle class="dot d-rag" cx="539" cy="120.5" r="6"/>
+<text class="lab t-rag" x="539" y="148.5" text-anchor="middle">Retrieval</text>
+<circle class="ring r-systems" cx="488" cy="193.6" r="6"/>
+<circle class="dot d-systems" cx="488" cy="193.6" r="6"/>
+<text class="lab t-systems" x="488" y="221.6" text-anchor="middle">ML systems</text>
+<circle class="ring r-efficiency" cx="253.4" cy="200.4" r="6"/>
+<circle class="dot d-efficiency" cx="253.4" cy="200.4" r="6"/>
+<text class="lab t-efficiency" x="253.4" y="228.4" text-anchor="middle">Efficiency</text>
+<circle class="ring r-multimodal" cx="120.8" cy="149.4" r="6"/>
+<circle class="dot d-multimodal" cx="120.8" cy="149.4" r="6"/>
+<text class="lab t-multimodal" x="120.8" y="177.4" text-anchor="middle">Multimodal</text>
+</svg>

@@ -16,6 +16,11 @@ I like the parts of AI that sit around the model. Retrieval, evaluation, latency
 
 I get suspicious when a demo works on the first try. My favorite part is the unglamorous work after that, getting it to behave the ten-thousandth time too.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
+  <img src="assets/focus-light.svg" alt="Six areas I keep coming back to: AI agents, LLM systems, retrieval, ML systems, efficiency and multimodal models" width="670">
+</picture>
+
 ### Ask me something
 
 Click a question.
