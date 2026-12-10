@@ -9,13 +9,10 @@ I'm a master's student in AI at Carnegie Mellon, and I sit somewhere between mac
 
 I like the parts of AI that sit around the model. Retrieval, evaluation, latency, and the tests that tell you if an agent really works.
 
-```console
-$ ./demo
-works on the first try ✅
-
-$ ./demo --times 10000
-...this is the part I like
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" alt="A demo that works on the first try, then fails on run 9,999 of 10,000. This is the part I like." width="480">
+</picture>
 
 I get suspicious when a demo works on the first try. My favorite part is the unglamorous work after that, getting it to behave the ten-thousandth time too.
 
