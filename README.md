@@ -23,8 +23,6 @@ Payments engineering. Co-led moving 50+ post-trade reports from on-premises serv
 | **LLaMA-3 Edge Compression** | LLaMA-3 8B compressed to about 5 GB for an Apple M4, with distillation to win back what compression costs. |
 | **Hybrid RAG for Domain-Specific QA** | Sparse and dense retrieval with reranking, built without frameworks. |
 
-Write-ups with diagrams and results are on [my site](https://anirudh-mishra-portfolio.vercel.app).
-
 ## Open source
 
 I contribute to [MLflow](https://github.com/mlflow/mlflow), mostly around LLM tracing. I reported a bug where OpenAI calls could fail while tracing was on ([#28606](https://github.com/mlflow/mlflow/issues/28606), now fixed), along with the underlying issue in the OpenAI Python SDK.
@@ -38,4 +36,4 @@ I contribute to [MLflow](https://github.com/mlflow/mlflow), mostly around LLM tr
 
 ## Get in touch
 
-[Portfolio](https://anirudh-mishra-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anirudh-mishra02) · amishra3@andrew.cmu.edu
+[LinkedIn](https://www.linkedin.com/in/anirudh-mishra02) · amishra3@andrew.cmu.edu
